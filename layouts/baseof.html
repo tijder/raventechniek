@@ -4,7 +4,7 @@
   {{ partial "head.html" . }}
 </head>
 <body>
-  <div class="top"><div class="wrap"><span>{{ site.Params.slogan }}</span><span>{{ site.Params.storingsdienst }}</span></div></div>
+  <div class="top"><div class="wrap"><span>{{ site.Params.slogan }}</span><span><a href="tel:{{ site.Params.telefoonLink }}">{{ site.Params.storingsdienst }}</a></span></div></div>
   {{ partial "nav.html" . }}
   <main id="top">
     {{ block "main" . }}{{ end }}

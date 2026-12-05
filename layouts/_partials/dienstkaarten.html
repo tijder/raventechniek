@@ -1,6 +1,6 @@
 {{- /* Verwacht een lijst met dienstpagina's. */ -}}
 <div class="cards">
   {{- range . }}
-  <a class="card" href="{{ .RelPermalink }}"><div class="icon">{{ .Params.icoon }}</div><h3>{{ .Title }}</h3><p>{{ .Params.samenvatting }}</p><span class="more">Meer lezen →</span></a>
+  <a class="card" href="{{ .RelPermalink }}"><div class="icon">{{ partial "icoon.html" .Params.icoon }}</div><h3>{{ .Title }}</h3><p>{{ .Params.samenvatting }}</p><span class="more">Meer lezen →</span></a>
   {{- end }}
 </div>

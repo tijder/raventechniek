@@ -1,6 +1,6 @@
 ---
 title: "Elektra-installaties"
-icoon: "⚡"
+icoon: "bliksem"
 weight: 10
 samenvatting: "Aanleg en uitbreiding van groepenkasten, wandcontactdozen, schakelaars en complete installaties."
 description: "Aanleg en uitbreiding van elektra-installaties voor woning en bedrijf: bedrading, wandcontactdozen, schakelaars, netwerk en een zwaardere aansluiting."

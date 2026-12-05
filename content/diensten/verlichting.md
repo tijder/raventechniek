@@ -1,6 +1,6 @@
 ---
 title: "Verlichting"
-icoon: "☼"
+icoon: "lamp"
 weight: 40
 samenvatting: "Binnen- en buitenverlichting, LED-oplossingen, sensoren en slim geschakelde verlichting."
 description: "Binnen- en buitenverlichting, LED, sensoren en draadloos of slim schakelen. Raventechniek adviseert en installeert."

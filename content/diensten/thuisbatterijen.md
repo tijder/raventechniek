@@ -1,6 +1,6 @@
 ---
 title: "Thuisbatterijen"
-icoon: "▰"
+icoon: "batterij"
 weight: 80
 samenvatting: "Installatie van thuisbatterijen waarmee u opgewekte energie slim kunt opslaan en later kunt gebruiken."
 description: "Thuisbatterij laten installeren? Sla uw opgewekte zonne-energie op en gebruik die later. Raventechniek adviseert en installeert."

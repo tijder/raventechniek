@@ -1,8 +1,13 @@
 <footer>
+  {{ with site.GetPage "/diensten" }}
+  <nav class="wrap foot-nav" aria-label="Diensten"><a href="{{ .RelPermalink }}"><b>{{ .Title }}</b></a>{{ range .RegularPages.ByWeight }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}</nav>
+  {{ end }}
   <div class="wrap foot">
     <div><b>{{ site.Title }}</b> - {{ site.Params.ondertitel }}
+      {{- with site.Params.werkgebied }} · Werkzaam in {{ . }}{{ end }}
       {{- with site.Params.kvk }} · KvK {{ . }}{{ end }}
       {{- with site.Params.btw }} · BTW {{ . }}{{ end }}</div>
     <span>© <span id="year">{{ now.Year }}</span> {{ site.Title }}. Alle rechten voorbehouden.</span>
   </div>
 </footer>
+<div class="mobile-bar"><a href="tel:{{ site.Params.telefoonLink }}">{{ partial "icoon.html" "telefoon" }}Bellen</a>{{ with site.Params.whatsapp }}<a href="https://wa.me/{{ . }}" target="_blank" rel="noopener">{{ partial "icoon.html" "chat" }}WhatsApp</a>{{ end }}</div>

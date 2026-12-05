@@ -26,12 +26,19 @@
 
 <section class="section gray" id="over-ons">
   <div class="wrap about">
-    <div class="visual" aria-label="Elektrotechniek"><div class="bolt">ϟ</div><div class="stamp">{{ site.Title | upper }}</div></div>
+    {{ if resources.Get "fotos/robin.jpg" }}<div class="visual has-foto">{{ partial "foto.html" (dict "naam" "robin" "maat" "800x860" "alt" "Robin Raven van Raventechniek") }}<div class="stamp">{{ site.Title | upper }}</div></div>{{ else }}<div class="visual" aria-label="Elektrotechniek"><div class="bolt">{{ partial "icoon.html" "bliksem" }}</div><div class="stamp">{{ site.Title | upper }}</div></div>{{ end }}
     <div>{{ with .Params.over }}<span class="eyebrow">{{ .eyebrow }}</span><h2>{{ .titel }}</h2>{{ end }}{{ .Content }}{{ with .Params.over }}<div class="ticks">{{ range .punten }}<span>{{ . }}</span>{{ end }}</div><a class="btn" href="#contact">{{ .knop }}</a>{{ end }}</div>
   </div>
 </section>
 
-<section class="section" id="werkwijze">
+<section class="section" id="ons-werk">
+  <div class="wrap">
+    <div class="head"><div><span class="eyebrow">Ons werk</span><h2>Een indruk van ons werk.</h2></div><p>Foto's van recente projecten.</p></div>
+    <div class="gallery">{{ range hugo.Data.projecten }}<figure>{{ partial "foto.html" (dict "naam" .foto "maat" "800x600" "alt" (.titel | default "Project van Raventechniek")) }}{{ with .titel }}<figcaption>{{ . }}</figcaption>{{ end }}</figure>{{ end }}</div>
+  </div>
+</section>
+
+<section class="section gray" id="werkwijze">
   <div class="wrap">{{ with .Params.werkwijze }}<div class="head"><div><span class="eyebrow">{{ .eyebrow }}</span><h2>{{ .titel }}</h2></div><p>{{ .tekst }}</p></div>{{ end }}<div class="process">{{ range hugo.Data.werkwijze }}<article class="step"><h3>{{ .titel }}</h3><p>{{ .tekst }}</p></article>{{ end }}</div></div>
 </section>
 

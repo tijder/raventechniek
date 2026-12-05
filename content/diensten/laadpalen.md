@@ -1,6 +1,6 @@
 ---
 title: "Laadpalen"
-icoon: "EV"
+icoon: "stekker"
 weight: 70
 samenvatting: "Advies en vakkundige installatie van laadpalen voor thuis, inclusief een veilige aansluiting op de groepenkast."
 description: "Laadpaal thuis laten installeren? Raventechniek geeft advies en zorgt voor een veilige aansluiting op de groepenkast."

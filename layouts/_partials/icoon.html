@@ -1,0 +1,20 @@
+{{- /* Lijn-iconen (24x24). Gebruik: {{ partial "icoon.html" "bliksem" }} */ -}}
+{{- $paden := dict
+  "bliksem" "M13 2 4 14h7l-1 8 9-12h-7z"
+  "huis" "M3 11 12 3l9 8M5 10v10h14V10M10 20v-6h4v6"
+  "storing" "M12 3 2 20h20zM12 10v5M12 17.5v.5"
+  "lamp" "M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3z"
+  "kast" "M4 3h16v18H4zM8 7v5M12 7v5M16 7v5M8 16h8"
+  "schild" "M12 3 4 6v6c0 4.5 3.2 8 8 9 4.8-1 8-4.5 8-9V6zM8.5 12l2.5 2.5 4.5-5"
+  "stekker" "M9 2v6M15 2v6M6 8h12v3a6 6 0 0 1-12 0zM12 17v5"
+  "batterij" "M3 7h16v10H3zM19 10h2v4h-2M7 10v4M11 10v4"
+  "zon" "M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"
+  "telefoon" "M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"
+  "chat" "M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"
+  "camera" "M4 7h3l2-3h6l2 3h3v12H4zM12 10a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z"
+-}}
+{{- with index $paden . -}}
+<svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="{{ . }}"/></svg>
+{{- else -}}
+{{- warnf "Onbekend icoon: %q" . -}}
+{{- end -}}

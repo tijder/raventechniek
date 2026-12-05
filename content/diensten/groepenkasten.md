@@ -1,6 +1,6 @@
 ---
 title: "Groepenkasten"
-icoon: "▣"
+icoon: "kast"
 weight: 50
 samenvatting: "Vervanging, uitbreiding en controle van groepenkasten met aandacht voor capaciteit en veiligheid."
 description: "Groepenkast vervangen, uitbreiden of laten controleren? Raventechniek zorgt voor voldoende capaciteit en een veilige installatie."

@@ -1,8 +1,10 @@
 {{- $home := site.Home.RelPermalink -}}
+{{- $diensten := printf "%s#diensten" $home -}}
+{{- if not .IsHome }}{{ with site.GetPage "/diensten" }}{{ $diensten = .RelPermalink }}{{ end }}{{ end -}}
 <header>
   <div class="wrap nav">
     <a class="brand" href="{{ $home }}" aria-label="{{ site.Title }} home"><strong>{{ site.Title }}</strong><span>{{ site.Params.ondertitel | upper }}</span></a>
     <button class="menu" aria-label="Menu openen" aria-expanded="false">☰</button>
-    <nav class="links"><a href="{{ $home }}#diensten">Diensten</a><a href="{{ $home }}#over-ons">Over ons</a><a href="{{ $home }}#werkwijze">Werkwijze</a><a href="#contact">Contact</a><a class="cta" href="#contact">Offerte aanvragen</a></nav>
+    <nav class="links"><a href="{{ $diensten }}">Diensten</a><a href="{{ $home }}#over-ons">Over ons</a><a href="{{ $home }}#werkwijze">Werkwijze</a><a href="#contact">Contact</a><a class="cta" href="#contact">Offerte aanvragen</a></nav>
   </div>
 </header>

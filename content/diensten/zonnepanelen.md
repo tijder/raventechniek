@@ -1,6 +1,6 @@
 ---
 title: "Zonnepanelen"
-icoon: "☀"
+icoon: "zon"
 weight: 90
 samenvatting: "Advies, plaatsing en aansluiting van zonnepanelen voor duurzame energie en een lagere energierekening."
 description: "Zonnepanelen laten plaatsen en aansluiten? Raventechniek verzorgt advies, plaatsing en een veilige aansluiting op uw installatie."

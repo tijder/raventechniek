@@ -1,6 +1,6 @@
 ---
 title: "Onderhoud en controle"
-icoon: "✓"
+icoon: "schild"
 weight: 60
 samenvatting: "Preventieve controle en onderhoud om problemen, stilstand en onverwachte kosten te beperken."
 description: "Preventieve controle en onderhoud van uw elektrische installatie, om storingen, stilstand en onverwachte kosten te beperken."

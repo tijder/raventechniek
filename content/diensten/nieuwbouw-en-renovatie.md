@@ -1,6 +1,6 @@
 ---
 title: "Nieuwbouw en renovatie"
-icoon: "⌂"
+icoon: "huis"
 weight: 20
 samenvatting: "Een toekomstbestendig elektraplan en een nette uitvoering voor woningen en bedrijfspanden."
 description: "Elektra bij nieuwbouw en renovatie: een doordacht elektraplan en nette uitvoering voor woningen en bedrijfspanden. Ook hulp bij doe-het-zelf."

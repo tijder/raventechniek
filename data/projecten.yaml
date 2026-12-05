@@ -1,0 +1,8 @@
+# Foto's voor "Ons werk" op de homepage. Zet per regel een jpg in assets/fotos/<foto>.jpg
+# en vul een korte titel in. Zonder foto verschijnt een placeholder.
+- foto: "project-1"
+  titel: ""
+- foto: "project-2"
+  titel: ""
+- foto: "project-3"
+  titel: ""

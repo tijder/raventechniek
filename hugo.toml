@@ -16,6 +16,13 @@ disableKinds = ["taxonomy", "term", "rss"]
   telefoon = "06 38349200"
   telefoonLink = "+31638349200"
   email = "robin123raven@gmail.com"
+  # Nummer voor de WhatsApp-knop (landcode zonder +). Leeg = geen knop.
+  whatsapp = "31638349200"
+  # Werkgebied; verschijnt in titels, contact, footer en structured data. Leeg = niet tonen.
+  werkgebied = "Bussum en het Gooi"
+
+  # Zolang de site een preview is: zoekmachines weren. Zet op false bij livegang op het eigen domein.
+  noindex = true
 
   # Vul in zodra bekend; verschijnt dan automatisch in de footer.
   kvk = ""

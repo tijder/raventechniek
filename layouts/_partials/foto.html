@@ -1,0 +1,8 @@
+{{- /* Toont assets/fotos/<naam>.jpg (bijgesneden naar .maat), of een placeholder als de foto ontbreekt.
+       Gebruik: {{ partial "foto.html" (dict "naam" "project-1" "maat" "800x600" "alt" "...") }} */ -}}
+{{- with resources.Get (printf "fotos/%s.jpg" .naam) -}}
+{{- $f := .Fill (printf "%s q82" $.maat) -}}
+<img class="foto" src="{{ $f.RelPermalink }}" width="{{ $f.Width }}" height="{{ $f.Height }}" alt="{{ $.alt }}" loading="lazy">
+{{- else -}}
+<div class="foto ph" role="img" aria-label="Foto volgt" style="aspect-ratio:{{ replace .maat "x" "/" | safeCSS }}">{{ partial "icoon.html" "camera" }}<span>Foto volgt</span><small>{{ .naam }}.jpg</small></div>
+{{- end -}}
