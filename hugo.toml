@@ -1,0 +1,25 @@
+# De baseURL wordt bij het publiceren door GitHub Actions overschreven.
+baseURL = "https://tijder.github.io/raventechniek/"
+locale = "nl-NL"
+defaultContentLanguage = "nl"
+title = "Raventechniek"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term", "rss"]
+
+[params]
+  ondertitel = "Elektrotechniek en bouw"
+  slogan = "Vakwerk in elektrotechniek en bouw"
+  storingsdienst = "24/7 storingsdienst"
+  description = "Raventechniek - elektrotechniek en bouw. Voor elektra-installaties, laadpalen, thuisbatterijen, zonnepanelen, storingen, renovatie en onderhoud."
+
+  # Contactgegevens
+  telefoon = "06 38349200"
+  telefoonLink = "+31638349200"
+  email = "robin123raven@gmail.com"
+
+  # Vul in zodra bekend; verschijnt dan automatisch in de footer.
+  kvk = ""
+  btw = ""
+
+[markup.goldmark.renderer]
+  unsafe = false

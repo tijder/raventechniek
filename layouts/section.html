@@ -1,0 +1,17 @@
+{{ define "main" }}
+<section class="hero page-hero">
+  <div class="wrap">
+    <span class="eyebrow">{{ .Title }}</span>
+    <h1>{{ .Params.kop | default .Title }}</h1>
+    {{ with .Params.samenvatting }}<p>{{ . }}</p>{{ end }}
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    {{ partial "dienstkaarten.html" .RegularPages.ByWeight }}
+  </div>
+</section>
+
+{{ partial "contact.html" . }}
+{{ end }}

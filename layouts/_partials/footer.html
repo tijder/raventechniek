@@ -1,0 +1,8 @@
+<footer>
+  <div class="wrap foot">
+    <div><b>{{ site.Title }}</b> - {{ site.Params.ondertitel }}
+      {{- with site.Params.kvk }} · KvK {{ . }}{{ end }}
+      {{- with site.Params.btw }} · BTW {{ . }}{{ end }}</div>
+    <span>© <span id="year">{{ now.Year }}</span> {{ site.Title }}. Alle rechten voorbehouden.</span>
+  </div>
+</footer>

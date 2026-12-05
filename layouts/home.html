@@ -1,0 +1,39 @@
+{{ define "main" }}
+{{- $diensten := site.GetPage "/diensten" -}}
+{{ with .Params.hero }}
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">{{ .eyebrow }}</span>
+      <h1>{{ .titel }}</h1>
+      <p>{{ .tekst }}</p>
+      <div class="actions"><a class="btn" href="#contact">{{ .knop }}</a><a class="btn alt" href="#diensten">{{ .knop2 }}</a></div>
+    </div>
+    <aside>
+      {{ with .kaart }}<div class="service-card"><h3>{{ .titel }}</h3><p>{{ .tekst }}</p><ul>{{ range .punten }}<li>{{ . }}</li>{{ end }}</ul></div>{{ end }}
+      <div class="proof">{{ range .bewijs }}<div><b>{{ .kop }}</b><span>{{ .tekst }}</span></div>{{ end }}</div>
+    </aside>
+  </div>
+</section>
+{{ end }}
+
+<section class="section" id="diensten">
+  <div class="wrap">
+    {{ with .Params.diensten }}<div class="head"><div><span class="eyebrow">{{ .eyebrow }}</span><h2>{{ .titel }}</h2></div><p>{{ .tekst }}</p></div>{{ end }}
+    {{ partial "dienstkaarten.html" $diensten.RegularPages.ByWeight }}
+  </div>
+</section>
+
+<section class="section gray" id="over-ons">
+  <div class="wrap about">
+    <div class="visual" aria-label="Elektrotechniek"><div class="bolt">ϟ</div><div class="stamp">{{ site.Title | upper }}</div></div>
+    <div>{{ with .Params.over }}<span class="eyebrow">{{ .eyebrow }}</span><h2>{{ .titel }}</h2>{{ end }}{{ .Content }}{{ with .Params.over }}<div class="ticks">{{ range .punten }}<span>{{ . }}</span>{{ end }}</div><a class="btn" href="#contact">{{ .knop }}</a>{{ end }}</div>
+  </div>
+</section>
+
+<section class="section" id="werkwijze">
+  <div class="wrap">{{ with .Params.werkwijze }}<div class="head"><div><span class="eyebrow">{{ .eyebrow }}</span><h2>{{ .titel }}</h2></div><p>{{ .tekst }}</p></div>{{ end }}<div class="process">{{ range hugo.Data.werkwijze }}<article class="step"><h3>{{ .titel }}</h3><p>{{ .tekst }}</p></article>{{ end }}</div></div>
+</section>
+
+{{ partial "contact.html" . }}
+{{ end }}

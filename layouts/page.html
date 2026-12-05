@@ -1,0 +1,30 @@
+{{ define "main" }}
+<section class="hero page-hero">
+  <div class="wrap">
+    <a class="eyebrow" href="{{ .Parent.RelPermalink }}">← {{ .Parent.Title }}</a>
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.samenvatting }}<p>{{ . }}</p>{{ end }}
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap page-grid">
+    <article class="prose">
+      {{ .Content }}
+      <a class="btn" href="#contact">Vraag een vrijblijvende offerte aan</a>
+    </article>
+    <aside>
+      <div class="service-card side"><h3>Direct contact?</h3><p>Bel of mail voor advies of een afspraak.</p><ul><li><a href="tel:{{ site.Params.telefoonLink }}">{{ site.Params.telefoon }}</a></li><li><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></li><li>{{ site.Params.storingsdienst }}</li></ul></div>
+    </aside>
+  </div>
+</section>
+
+<section class="section gray">
+  <div class="wrap">
+    <div class="head"><div><span class="eyebrow">Onze diensten</span><h2>Meer van Raventechniek.</h2></div></div>
+    {{ partial "dienstkaarten.html" (where .Parent.RegularPages.ByWeight "RelPermalink" "ne" .RelPermalink) }}
+  </div>
+</section>
+
+{{ partial "contact.html" . }}
+{{ end }}
