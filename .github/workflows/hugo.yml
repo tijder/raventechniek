@@ -39,6 +39,8 @@ jobs:
           HUGO_ENVIRONMENT: production
           TZ: Europe/Amsterdam
         run: hugo --gc --minify --panicOnWarning --baseURL "${{ steps.pages.outputs.base_url }}/"
+      - name: Interne links controleren
+        run: python3 scripts/check-links.py public "${{ steps.pages.outputs.base_path }}"
       - name: Artifact uploaden
         uses: actions/upload-pages-artifact@v5
         with:

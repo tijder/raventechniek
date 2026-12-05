@@ -4,9 +4,10 @@
   {{ partial "head.html" . }}
 </head>
 <body>
+  <a class="skip" href="#top">Ga naar de inhoud</a>
   <div class="top"><div class="wrap"><span>{{ site.Params.slogan }}</span><span><a href="tel:{{ site.Params.telefoonLink }}">{{ site.Params.storingsdienst }}</a></span></div></div>
   {{ partial "nav.html" . }}
-  <main id="top">
+  <main id="top" tabindex="-1">
     {{ block "main" . }}{{ end }}
   </main>
   {{ partial "footer.html" . }}

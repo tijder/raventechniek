@@ -2,6 +2,8 @@
 title: "Storingen oplossen"
 icoon: "storing"
 weight: 30
+# Toont de bel- en WhatsApp-knop direct bovenaan de pagina.
+belknop: true
 samenvatting: "Gerichte diagnose en een veilige oplossing voor uitval, kortsluiting en andere elektraproblemen."
 description: "Stroomstoring, kortsluiting of een groep die blijft uitvallen? Raventechniek zoekt de oorzaak en lost het veilig op. 24/7 storingsdienst."
 ---

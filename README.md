@@ -17,6 +17,7 @@ Open daarna de URL die Hugo toont (eindigt op `/raventechniek/`).
 | Telefoon, e-mail, WhatsApp, werkgebied, KvK/BTW | `hugo.toml` onder `[params]` |
 | Teksten homepage (hero, over ons) | `content/_index.md` |
 | Diensten (kaart + eigen pagina) | `content/diensten/*.md` |
+| Privacyverklaring | `content/privacy.md` |
 | Stappen "werkwijze" | `data/werkwijze.yaml` |
 | Foto's | `assets/fotos/` (zie hieronder) |
 | Iconen | `layouts/_partials/icoon.html` |
@@ -45,6 +46,12 @@ De deelafbeelding voor WhatsApp en social media is `static/og.png` (1200×630).
 ## Publiceren
 
 Elke push naar `main` bouwt en publiceert de site (`.github/workflows/hugo.yml`). De Hugo-versie staat vast in die workflow.
+
+Voor het publiceren controleert de workflow alle interne links en ankers; bij een kapotte link wordt er niet gepubliceerd. Lokaal draaien:
+
+```sh
+hugo --gc --minify && python3 scripts/check-links.py public /raventechniek
+```
 
 ## Eigen domein (later)
 
